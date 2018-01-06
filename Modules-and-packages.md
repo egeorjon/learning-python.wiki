@@ -173,7 +173,19 @@ The only solution is for the package author to provide an explicit index of the 
 __all__ = [ "length", "weight" ]
 ```
 
-# 
+## Intra packages references
+
+When packages are structured into subpackages, we can use both absolute, and relative path
+For example, if we want, from the chemical package, use a module of the physical package, we can have the following syntax
+```python
+from ..physical import length
+```
+Same if we want to use a module of the physical package from the module clothes.py
+```python
+from .physical import length
+```
+
+
 # Install / uninstall public packages
 
 [Python Package Index (“PyPI”)](http://pypi.python.org) 
