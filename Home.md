@@ -2,5 +2,8 @@ Welcome to the learning-python wiki!
 
 # Table of content
 
-1. Modules and Packages
+1. Introduction
+2. Flow control tools
+3. Data structures
+4. Modules and Packages
 
