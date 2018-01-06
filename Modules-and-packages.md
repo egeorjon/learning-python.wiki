@@ -138,7 +138,44 @@ This variable is initiated using the values of
 
 # The packages
 
+# Install / uninstall public packages
+
+Packages are a way of structuring Python’s module namespace by using “dotted module names”. For example, the module name `A.B` designates a submodule named `B` in a package named `A`.
+
+A package is a directory containing modules. This directory must include also the file `__init__.py`
+
+For example
+```
+conversion
+    __init__.py
+    clothes.py
+    physical
+        __init__.py
+        length.py
+        weight.py
+    chemical
+        __init__.py
+        ... ...
+```
+With this packages structure, we can use several syntaxes for import
+```python
+>>> import conversion.physical.length
+>>>
+>>> from conversion.physical import length
+>>>
+```
+
+## Import * for packages
+By default this command is not possible.
+
+The only solution is for the package author to provide an explicit index of the package. The import statement uses the following convention: if a package’s `__init__.py` code defines a list named `__all__`, it is taken to be the list of module names that should be imported when from package import * is encountered.
+```python
+__all__ = [ "length", "weight" ]
+```
+
+# 
+# Install / uninstall public packages
+
 [Python Package Index (“PyPI”)](http://pypi.python.org) 
 
-
-# Make our own packages
+To be completed
