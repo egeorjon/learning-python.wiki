@@ -9,7 +9,7 @@ import <module>
 ```
 The command `import` loads all functions, classes of the file, and initiate the module, by executing executable statements.
 
-A module is always initiated once. Even if, in a script, we have several import command of the same module, this module will be loaded and executed only with the first import command.
+A module is always initiated once. Even if, in a script, we have several import commands of the same module, this module will be loaded and executed only with the first import command.
 
 ```python
 >>> import(math)
@@ -94,7 +94,7 @@ it will happen exactly the same thing than when we use the `import`command
 import <module>
 ```
 
-For performing tests on the module's functions, or for using the module as a script, we may want to manage two different behavior of the module.
+For performing tests on the module's functions, or for using the module as a script, we may want to manage two different behaviors of the module.
 
 This can be done using the global variable __name__. 
 
