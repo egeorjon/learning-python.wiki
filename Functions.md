@@ -49,3 +49,16 @@ a = 8.
 
 # Functions parameters
 
+## Default arguments
+
+```python
+def my_function(arg1, arg2=4, arg3='Please try again!'):
+    pass
+``` 
+In this case, when we call the function, the only the first argument is mandatory. The other are optionals.
+
+This function can be called as following:
+* `my_function('Test')`,
+* `my_function('Test', 3)`,
+* `my_function('Test', 3, 'Thanks')`.
+
