@@ -62,3 +62,29 @@ This function can be called as following:
 * `my_function('Test', 3)`,
 * `my_function('Test', 3, 'Thanks')`.
 
+The default values are evaluated at the point of function definition in the defining scope, so that
+```python
+i = 5
+
+def f(arg=i):
+    print(arg)
+
+i = 6
+f()
+```
+
+## Keyword Arguments
+
+Functions can also be called using keyword arguments of the form kwarg=value
+with the following definition
+```python
+def my_function(value, action='add', type='weight'):
+    pass
+``` 
+
+We can call the function with the following sentences:
+* `my_function(1000)`,
+* `my_function(1000, type='length')`,
+* `my_function(value=1000, action='multiply')`,
+* `my_function(type='length', value=1000)`.
+
