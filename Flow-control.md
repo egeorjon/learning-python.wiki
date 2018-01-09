@@ -1,4 +1,4 @@
-# Comparison operators
+# Conditions operators
 
 Operator | Symbol
 ---------|----------
@@ -63,13 +63,32 @@ Example:
 ```
 
 ```python
->>> values = [ 1, 3, 5]
->>> for i in values:
+>>> for i in range(4):
+...     print(i)
+...
+0
+1
+2
+3
+```
+
+```python
+>>> for i in range(1,4):
 ...     print(i)
 ...
 1
+2
 3
-5
+```
+
+```python
+>>> d = {'x': 1, 'y': 2, 'z': 3} 
+>>> for key, value in d.items():
+...     print("%:%".format(key,value))
+...
+x:1
+y:2
+z:3
 ```
 
 # *while* statement
