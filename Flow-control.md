@@ -1,3 +1,14 @@
+# Comparison operators
+
+Operator | Symbol
+---------|----------
+and | &
+or | |
+below / below or equal | < <=
+above / above or equal | > >=
+equal | ==
+not equal | != 
+
 # *If* statement
 
 Syntax:
