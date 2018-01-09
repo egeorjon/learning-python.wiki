@@ -3,7 +3,7 @@
 Operator | Symbol
 ---------|----------
 and | &
-or | |
+or | \|
 below / below or equal | < <=
 above / above or equal | > >=
 equal | ==
