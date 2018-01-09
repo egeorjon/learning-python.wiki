@@ -2,8 +2,8 @@
 
 Operator | Symbol
 ---------|----------
-and | &
-or | \|
+and | and
+or | or
 below / below or equal | < <=
 above / above or equal | > >=
 equal | ==
