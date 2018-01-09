@@ -4,6 +4,7 @@ Operator | Symbol
 ---------|----------
 and | and
 or | or
+not | not
 below / below or equal | < <=
 above / above or equal | > >=
 equal | ==
@@ -39,5 +40,36 @@ else
 ```
 
 # *for* statement
+ Python’s for statement iterates over the items of any sequence (a list or a string).
+
+Syntax:
+```python
+for <variable> in <sequence>:
+    <statement>
+    ... ...
+    <statement>
+```
+Again, sequence = list or string
+
+Example: 
+```python
+>>> values = [ 1, 3, 5]
+>>> for i in values:
+...     print(i)
+...
+1
+3
+5
+```
+
+```python
+>>> values = [ 1, 3, 5]
+>>> for i in values:
+...     print(i)
+...
+1
+3
+5
+```
 
 # *while* statement
