@@ -127,7 +127,9 @@ Infinite
 Infinite
 ```
 
-# *break* / *continue* / *else*
+# *break* / *continue* / *else* / *pass*
+
+## *break* / *continue*
 
 * break: stop the loop, and move out of the loop immediately
 * continue: stop the current iteration of the loop, and jump to the next iteration
@@ -160,6 +162,9 @@ Found a number 7
 Found an even number 8
 Found a number 9
 ```
+
+## *else*
+
 `else` clause is executed when 
 * the loop terminates through exhaustion of the list (with for) 
 * or when the condition becomes false (with while)
@@ -185,5 +190,22 @@ Found a number 9
 8 equals 2 * 4
 9 equals 3 * 3
 ```
+
+# *pass*
+
+The `pass` statement does nothing. It can be used when a statement is required syntactically but the program requires no action.
+
+```python
+>>> while True:
+...     pass  # Busy-wait for keyboard interrupt (Ctrl+C)
+...
+```
+
+```python
+>>> class AnEmptyClass:
+...     pass
+...
+```
+
 
 
