@@ -9,6 +9,13 @@ below / below or equal | < <=
 above / above or equal | > >=
 equal | ==
 not equal | != 
+in | in
+
+**In** operator
+```python
+if ok in ('y', 'ye', 'yes'):
+    print('True')
+```
 
 # *If* statement
 
