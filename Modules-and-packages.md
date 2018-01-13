@@ -17,13 +17,6 @@ A module is always initiated once. Even if, in a script, we have several import 
 1
 ```
 
-```python
-try:
-    from PIL import Image
-except ImportError:
-    sys.exit("Cannot import from PIL: Do `pip3 install --user Pillow` to install")
-```
-
 ## More about modules
 
 Two functions can help us to see what the module is providing
@@ -89,6 +82,14 @@ We can use also a wilcard
 >>> log10(100)
 2.0
 >>>
+```
+Use exception to prevent error message 
+```python
+try:
+    from PIL import Image
+except ImportError:
+    sys.exit("Cannot import from PIL: Do `pip3 install --user Pillow` to install")
+```
 
 ## Modules and executable statements
 
