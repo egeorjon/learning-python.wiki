@@ -31,7 +31,7 @@ Complex|complex|3+4j
 * Hexa: 0x33AAFF
 * Binairies: 0b10011010
 
-##Operations on numbers
+## Operations on numbers
 
 Operators | Description
 ---- | ----
@@ -42,3 +42,6 @@ x / y | Division
 x ** y | Power
 x \| y | Bitwise OR (union)
 x & y | Bitwise AND (intersection)
+x ^ y | Bitwise XOR
+
+# Strings
