@@ -25,3 +25,20 @@ decimal|Float| 3.14116, -32.7, 34E-10
 Fraction|Fraction| Fraction(1,3)
 Complex|complex|3+4j
 
+## Binaries, octal, hexa, decimal
+
+* Octal: 0o163
+* Hexa: 0x33AAFF
+* Binairies: 0b10011010
+
+##Operations on numbers
+
+Operators | Description
+---- | ----
+x + y | Addition
+x - y | Subtraction
+x * y | Multiplication
+x / y | Division
+x ** y | Power
+x \| y | Bitwise OR (union)
+x & y | Bitwise AND (intersection)
