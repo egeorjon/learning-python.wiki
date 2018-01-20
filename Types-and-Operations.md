@@ -27,9 +27,38 @@ Complex|complex|3+4j
 
 ## Binaries, octal, hexa, decimal
 
+Notation:
 * Octal: 0o163
 * Hexa: 0x33AAFF
 * Binairies: 0b10011010
+
+Conversion functions: `bin()`, `hex()`, `oct()`, `int()`
+
+```python
+>>> x = 1234
+>>> bin(x)
+'0b10011010010'
+>>> oct(x)
+'0o2322'
+>>> hex(x)
+'0x4d2'
+>>> int('4d2', 16)
+1234
+>>> int('10011010010', 2)
+1234
+>>>
+```
+
+Display functions:
+```python
+>>> format(x, 'b')
+'10011010010'
+>>> format(x, 'o')
+'2322'
+>>> format(x, 'x')
+'4d2'
+>>>
+```
 
 ## Operations on numbers
 
