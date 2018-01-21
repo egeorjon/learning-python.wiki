@@ -14,47 +14,56 @@ Basic form
 ```python
 >>> x = 'Spam'
 >>> x
-Spam
+'Spam'
 ```
 
 Tuple assignment
 ```python
 >>> x, y = 'Spam', 'Ham'
 >>> x
-Spam
+'Spam'
 >>> y
-Ham
+'Ham'
 ```
 
 List assignment
 ```python
 >>> [spam, ham] = ['yum', 'YUM']
 >>> spam
-yum
+'yum'
 >>> ham
-YUM
+'YUM'
 ```
 
 Sequence assignment
 ```python
 >>> a, b, c, d = 'spam'
 >>> a
-s
+'s'
 >>> b
-p
+'p'
 >>> c
-a
+'a'
 >>> d
-m
+'m'
 ```
 
 Extended sequence unpacking (Python 3.X)
 ```python
 >>> a, *b = 'spam'
 >>> a
-s
+'s'
 >>> b
-pam
+'pam'
 ```
 
+Multiple-target assignment
+```python
+>>> x = y = 'spam'
+>>> x
+'spam'
+>>> y
+'spam'
+```
+The names `x` and `y` are both assigned references to the same string object
 
