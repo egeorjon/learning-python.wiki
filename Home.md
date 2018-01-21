@@ -2,7 +2,9 @@ Welcome to the learning-python wiki!
 
 # Table of content
 
-1. [Types and operations](./Types-and-Operations)
+1. Types and operations
+    1. [Core types](./core-types)
+    1. [Numbers](./numbers)
 1. [Flow control Tools](./Flow-control)
 1. [Functions](./functions)
 1. [Data structures](./data-structures)
