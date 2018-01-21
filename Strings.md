@@ -4,9 +4,11 @@ A string is a list of character.
 
 We can write strings with 3 methods:
 
-* between quotes, like `'"This is a string'`
-* between double-quotes, like `'This is a string'`
+* between quotes, like `'This is a string'`
+* between double-quotes, like `"This is a string"`
 * between triple-quotes (for block strings), like `"""this a string"""`
+
+
 
 # Assigment
 
@@ -55,3 +57,16 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 TypeError: 'str' object does not support item assignment
 ```
+
+# Some functions
+
+Considering `s = "spam"`, and `d = "a,b,c"`
+
+Syntax | Function | Result
+----|----|---
+s.find('pa') | Search | 1
+s.rstrip() | remove trailing whitespace |
+s.replace('pa', 'xx') | Substring replacement | s contains "sxxm"
+d.split(',') | split on delimiter | [ "a", "b", "c" ]
+s.isdigit() | is the content a number | FALSE
+s.lower() | case conversion | spam
