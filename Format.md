@@ -34,11 +34,11 @@ Optionaly, `r` can be replaced by `a` for ascii display.
 
 Operation | Syntax | Result
 ---|---|---
-Align right | `'{:>10}'.format('test')` | `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;test`
-Align left | `'{:10}'.format('test')` | `test&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-Align left | `'{:<10}'.format('test')` |`test&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+Align right | `'{:>10}'.format('test')` | `. . . . . . test`
+Align left | `'{:10}'.format('test')` | `test . . . . . .`
+Align left | `'{:<10}'.format('test')` |`test . . . . . .`
 Character for padding | `'{:_>10}'.format('test')` | `______test`
-Center | `'{:^10}'.format('test')` | `&nbsp;&nbsp;&nbsp;test&nbsp;&nbsp;&nbsp;`
+Center | `'{:^10}'.format('test')` | `. . . . test . . .`
 
 # Numbers
 
