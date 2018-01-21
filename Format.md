@@ -35,4 +35,4 @@ Optionaly, `r` can be replaced by `a` for ascii display.
 ## Align right
 
 `'{:>10}'.format('test')`
-Output: ````````````````test`
+Output: ` `` `` `` `` `` ``test`
