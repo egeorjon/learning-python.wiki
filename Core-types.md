@@ -1,5 +1,3 @@
-# Core types
-
 Type|Comments/examples
 -----|----
 numbers | 1, 2, 3.14116, Fraction
