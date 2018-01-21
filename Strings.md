@@ -8,7 +8,11 @@ We can write strings with 3 methods:
 * between double-quotes, like `"This is a string"`
 * between triple-quotes (for block strings), like `"""this a string"""`
 
+Escape sequences:
 
+* with quotes: `'The David\'s car is "special"'`
+* with double quotes: `"The David's car is \"special\""`
+* with trible quotes: `"""The David's car is \"special\""""`
 
 # Assigment
 
