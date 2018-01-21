@@ -1,5 +1,13 @@
 A string is a list of character.
 
+# General
+
+We can write strings with 3 methods:
+
+* between quotes, like `'"This is a string'`
+* between double-quotes, like `'This is a string'`
+* between triple-quotes (for block strings), like `"""this a string"""`
+
 # Assigment
 
 ```python
