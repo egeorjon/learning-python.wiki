@@ -32,32 +32,13 @@ Optionaly, `r` can be replaced by `a` for ascii display.
 
 # Padding, and aligning strings
 
-## Align right
-
-`'{:>10}'.format('test')`
-
-Output:`      test`
-
-
-## Align left
-
-
-`'{:10}'.format('test')`
-`'{:<10}'.format('test')`
-
-Output:`test      `
-
-## Character for padding
-
-`'{:_>10}'.format('test')`
-
-Output: `______test`
-
-## Center
-
-`'{:^10}'.format('test')`
-
-Output: `   test   `
+Operation | Syntax | Result
+---|---|---
+Align right | `'{:>10}'.format('test')` | `      test`
+Align left | `'{:10}'.format('test')` | `test      `
+Align left | `'{:<10}'.format('test')` |`test      `
+Character for padding | `'{:_>10}'.format('test')` | `______test`
+Center | `'{:^10}'.format('test')` | `   test   `
 
 # Numbers
 
@@ -72,3 +53,26 @@ Syntax | result
 `'{: d}'.format((- 23))` | `-23`
 `'{: d}'.format(42)` | ` 42`
 `'{:=+5d}'.format(23)` | `+  23`
+
+# Named placeholders
+
+with 
+```python
+data = {'first': 'Hodor', 'last': 'Hodor!'}
+person = {'first': 'Jean-Luc', 'last': 'Picard'}
+values = [4, 8, 15, 16, 23, 42]
+```
+
+Syntax | result
+----|----
+`'{first} {last}'.format(first='Hodor', last='Hodor!')` | `Hodor Hodor!`
+`'{first} {last}'.format(**data)` | `Hodor Hodor!`
+`'{p[first]} {p[last]}'.format(p=person)` | `Jean-Luc Picard`
+`'{v[4]} {v[5]}'.format(v=values)` | `23 42`
+
+# Datetime
+
+Syntax | result
+----|----
+`` | ``
+`` | ``
