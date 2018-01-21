@@ -7,6 +7,7 @@ Welcome to the learning-python wiki!
 1. Types and operations
     1. [Core types](./core-types)
     1. [Numbers](./numbers)
+    1. [Strings](./strings)
 1. [Flow control Tools](./Flow-control)
 1. [Functions](./functions)
 1. [Data structures](./data-structures)
