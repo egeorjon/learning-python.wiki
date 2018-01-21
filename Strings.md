@@ -15,7 +15,7 @@ Escape sequences:
 The David's car is "special"
 >>> b = "The David's car is \"special\""
 >>> b
->>> The David's car is "special"
+The David's car is "special"
 >>> c = """The David's car is \"special\""""
 >>> c
 The David's car is "special"
