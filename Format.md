@@ -39,6 +39,8 @@ Align left | `'{:10}'.format('test')` | `test . . . . . .`
 Align left | `'{:<10}'.format('test')` |`test . . . . . .`
 Character for padding | `'{:_>10}'.format('test')` | `______test`
 Center | `'{:^10}'.format('test')` | `. . . . test . . .`
+Truncate | `'{:.5}'.format('xylophone')` | xylop
+Truncate + padding | `'{:10.5}'.format('xylophone')` | `xylop . . . . `
 
 # Numbers
 
@@ -74,5 +76,15 @@ Syntax | result
 
 Syntax | result
 ----|----
+`'{:%Y-%m-%d %H:%M}'.format(datetime(2001, 2, 3, 4, 5))` | `2001-02-03 04:05`
+`` | ``
+
+# Parametrized formats
+
+Syntax | result
+----|----
+`'{:{align}{width}}'.format('test', align='^', width='10')` | `. . . . test . . .`
+`'{:.{prec}} = {:.{prec}f}'.format('Gibberish', 2.7182, prec=3)` | `Gib = 2.718`
+`'{:{width}.{prec}f}'.format(2.7182, width=5, prec=2)` | ` 2.72`
 `` | ``
 `` | ``
