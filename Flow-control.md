@@ -4,14 +4,15 @@ Operator | Symbol
 ---------|----------
 and | and
 or | or
-not | not
+not | not (1)
 below / below or equal | < <=
 above / above or equal | > >=
 equal | ==
 not equal | != 
-in | in
+in | in (2)
 
-**In** operator
+1. `not` has a lower priority than non-Boolean operators, so `not a == b` is interpreted as `not (a == b)`, and `a == not b` is a syntax error.
+1. **In** operator
 ```python
 if ok in ('y', 'ye', 'yes'):
     print('True')
