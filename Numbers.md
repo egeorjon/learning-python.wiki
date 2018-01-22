@@ -56,7 +56,11 @@ x + y | Addition
 x - y | Subtraction
 x * y | Multiplication
 x / y | Division
+x // y | floored quotient of x and y
+x % y | remainder of x / y
+divmod(x, y) | the pair (x // y, x % y)
 x ** y | Power
+pow(x, y) | Power
 x \| y | Bitwise OR (union)
 x & y | Bitwise AND (intersection)
 x ^ y | Bitwise XOR
@@ -183,3 +187,15 @@ including number of digits and rounding.
 4.47213595499958
 >>>
 ```
+
+# Bitwise Operations on Integer Types
+
+Operation | Result
+----|----
+x \| y | bitwise or of x and y   
+x ^ y | bitwise exclusive or of x and y   
+x & y | bitwise and of x and y   
+x << n | x shifted left by n bits (1)(2) 
+x >> n | x shifted right by n bits (1)(3) 
+~x | the bits of x inverted 
+
