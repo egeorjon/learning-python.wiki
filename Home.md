@@ -20,4 +20,4 @@ Welcome to the learning-python wiki!
 1. [Data structures](./data-structures)
 1. [Objects and classes](./objects-and-classes)
 1. [Modules and Packages](./Modules-and-packages)
-
+1. [References](./references)
