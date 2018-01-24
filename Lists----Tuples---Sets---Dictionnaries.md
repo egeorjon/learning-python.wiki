@@ -151,6 +151,11 @@ Syntax is the same than for the list.
 
 ## Tuple membership
 
+```python
+>>> my_tuple.index("string")
+1
+```
+
 ## Operations on tuples
 
 ## Functions
