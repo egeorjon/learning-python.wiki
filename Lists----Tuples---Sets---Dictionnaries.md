@@ -2,7 +2,7 @@
 Object | Ordered | Mutable 
 ----|----|----
 Lists | Yes | Yes 
-Tuples | | 
+Tuples |Yes | No
 Sets | | 
 Dictionnaries | | 
 
@@ -100,9 +100,84 @@ Similarly, the * operator repeats a list a given number of times:
 ## Functions
 
 
-
 # Tuples
+
+Tuple is an ordered sequence of items, same as list.The only difference is that tuples are immutable. Tuples once created cannot be modified.
+
+Syntactically, a tuple is a comma-separated sequence of values:
+```python
+# Sequence
+1, 'string', 0.5, 3, 'a', 'b', 'c'
+# Optionnaly we can use parenthesis
+(1, 'string', 0.5, 3, 'a', 'b', 'c')
+```
+
+## Create a tuple
+
+```python
+>>> # Sequence
+>>> my_tuple = 1, 'string', 0.5, 3, 'a', 'b', 'c'
+>>> my_tuple
+>>> (1, 'string', 0.5, 3, 'a', 'b', 'c')
+>>>
+>>> # Optionnaly we can use parenthesis
+>>> my_tuple = (1, 'string', 0.5, 3, 'a', 'b', 'c')
+>>>
+>>> # Create a tuple with a single element (1)
+>>> my_tuple = (3,)
+```
+
+Comments
+1. The comma is mandatory for creating the tuple. If we do `my_tuple=(3)`, the type of `my_tuple` will be `int`.
+
+
+## Access to the elements of a tuple
+
+```python
+>>> my_tuple = (1, 'string', 0.5, 3, 'a', 'b', 'c')
+>>>
+>>> my_tuple[0]
+1
+>>> my_tuple[1:3]
+('string', 0.5)
+>>> 
+```
+
+## Tuple length
+
+## Tuple membership
+
+## Operations on tuples
+
+## Functions
+
 
 # Sets
 
-# Summary
+## Create a set
+
+## Access to the elements of a set
+
+## Set length
+
+## Set membership
+
+## Operations on set
+
+## Functions
+
+
+# Dictionnaries
+
+
+## Create a dictionnary
+
+## Access to the elements of a dictionnary
+
+## Dictionnarylength
+
+## Dictionnary membership
+
+## Operations on dictionnary
+
+## Functions
