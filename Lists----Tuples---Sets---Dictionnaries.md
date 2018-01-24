@@ -111,7 +111,6 @@ Syntactically, a tuple is a comma-separated sequence of values:
 # Optionnaly we can use parenthesis
 (1, 'string', 0.5, 3, 'a', 'b', 'c')
 ```
-
 ## Create a tuple
 
 ```python
@@ -130,7 +129,6 @@ Syntactically, a tuple is a comma-separated sequence of values:
 Comments
 1. The comma is mandatory for creating the tuple. If we do `my_tuple=(3)`, the type of `my_tuple` will be `int`.
 
-
 ## Access to the elements of a tuple
 
 Syntax is the same than for the list.
@@ -147,6 +145,18 @@ Syntax is the same than for the list.
 'c'
 ```
 
+The tuples are immutable objects:
+```python
+>>> my_tuple = (1, 'string', 0.5, 3, 'a', 'b', 'c')
+>>> my_tuple[0] = 'z'
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: 'tuple' object does not support item assignment
+```
+
+## Tuple assignment
+
+
 ## Tuple length
 
 ## Tuple membership
@@ -158,7 +168,17 @@ Syntax is the same than for the list.
 
 ## Operations on tuples
 
+The operations may help to modify a tuple. In the following example, we are replacing the first element:
+
+```python
+>>> my_tuple = (1, 'string', 0.5, 3, 'a', 'b', 'c')
+>>> my_tuple = ('z',) + my_tuple[1:]
+>>> my_tuple
+('z', 'string', 0.5, 3, 'a', 'b', 'c')
+
+
 ## Functions
+
 
 
 # Sets
