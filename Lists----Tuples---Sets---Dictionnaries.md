@@ -133,6 +133,8 @@ Comments
 
 ## Access to the elements of a tuple
 
+Syntax is the same than for the list.
+
 ```python
 >>> my_tuple = (1, 'string', 0.5, 3, 'a', 'b', 'c')
 >>>
@@ -141,6 +143,8 @@ Comments
 >>> my_tuple[1:3]
 ('string', 0.5)
 >>> 
+>>> my_tuple[-1]
+'c'
 ```
 
 ## Tuple length
