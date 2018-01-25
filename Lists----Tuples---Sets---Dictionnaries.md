@@ -318,8 +318,11 @@ set()
 
 Operation | Meaning | Results
 ----  |---- | ----
-a \| b | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
-a.union(b) | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
+`a \| b` | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
+`a.union(b)` or `b.union(a)` | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
+`a.intersect(b)` or `b.intersect(a)`| Intersection | ![Intersection of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_intersect.png)
+`a - b` or a.difference(b) | Difference | ![Difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_difference.png)
+`a ^ b` or a.symetric_difference(b) | Symetric difference | ![Symatric difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_symetric_diff.png)
 
 # Dictionnaries
 
