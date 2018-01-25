@@ -8,7 +8,7 @@ Welcome to the learning-python wiki!
     1. [Core types](./core-types)
     1. [Numbers](./numbers)
     1. [Strings](./strings)
-    1. [List/Tuple/Set/Dictionnary](./Lists-Tuples-Sets-Dictionnaries)
+    1. [List/Tuple/Set/Dictionnary](./Lists----Tuples---Sets---Dictionnaries)
 1. [Flow control Tools](./Flow-control)
     1. [Assignment](./assignment)
     1. [Conditions operators](./Flow-control#conditions-operators)
