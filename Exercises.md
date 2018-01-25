@@ -15,15 +15,22 @@
 
 ## Exercice 2:
 
-* Enter a name and an age using the input () statement. 
-* Display them.
-* Request again the name, but with the instruction raw_input (), and display the result
-* Finally, use "good practice": repeat the exercise by casting the inputs made with the raw_input () statement.
+* Enter a float. 
+* If it is positive or null, display its root, otherwise display an error message.
 
 ## Exercice 3:
 
-* Enter a float. 
-* If it is positive or null, display its root, otherwise display an error message.
+* Define the list `my_list` with the values 17, 38, 10, 25, 72.
+* Do the following actions
+    * sort and display the list,
+    * Add an element with the value `12`, then display the list ,
+    * Revert and display the list,
+    * Display the index for the element 17,
+    * Remove the element 38, and display the list,
+    * Display the sub-list from the 2nd to the 3rd element,
+    * Display the sub-list from the beginning to the 2nd element,
+    * Display the sub-list from the 3rd to the end of the list,
+    * Display the sub-list of the complete list.
 
 ## Exercice 4:
 
@@ -32,5 +39,7 @@
 * Repeat the exercise using the ternary instruction: `<res> = <a> if <condition> else <b>`
 
 ## Exercice 5:
+
+Write a function that takes a list of words as argument, and return a dictionary that contains the frequency of all words of the list
 
 
