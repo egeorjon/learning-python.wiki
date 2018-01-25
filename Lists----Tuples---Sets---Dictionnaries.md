@@ -318,8 +318,8 @@ set()
 
 Operation | Meaning | Results
 ----  |---- | ----
-a \| b | Union | 
-a.union(b) | Union |
+a \| b | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
+a.union(b) | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
 
 # Dictionnaries
 
