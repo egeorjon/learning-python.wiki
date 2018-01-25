@@ -313,16 +313,25 @@ set()
 >>> a = { 1, 2, 3, 4 }
 >>> b = { 3, 4, 5, 6 }
 ```
-
 ![Two sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_two.png)
 
 Operation | Meaning | Results
 ----  |---- | ----
 `a \| b` | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
 `a.union(b)` or `b.union(a)` | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
-`a.intersect(b)` or `b.intersect(a)`| Intersection | ![Intersection of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_intersect.png)
-`a - b` or a.difference(b) | Difference | ![Difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_difference.png)
-`a ^ b` or a.symetric_difference(b) | Symetric difference | ![Symatric difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_symetric_diff.png)
+`a.intersect(b)` or `b.intersect(a)`| Intersection | ![Intersection of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_intersection.png)
+`a - b` or `a.difference(b)` | Difference | ![Difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_difference.png)
+`a ^ b` or `a.symetric_difference(b)` | Symetric difference | ![Symatric difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_symetric_diff.png)
+
+## Other methods
+
+
+Method | Description
+--- | ---
+`copy()` | Return a shallow copy of a set 
+`isdisjoint()` | Return True if two sets have a null intersection 
+`issubset()` | Return True if another set contains this set 
+`issuperset()` | Return True if this set contains another set 
 
 # Dictionnaries
 
