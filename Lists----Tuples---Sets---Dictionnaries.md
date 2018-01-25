@@ -341,15 +341,92 @@ sum() | Return the sum of all elements in the set.
 
 # Dictionnaries
 
+Python dictionary is an unordered collection of items. While other compound data types have only value as an element, a dictionary has a key: value pair.
+
+Dictionaries are optimized to retrieve values when the key is known.
 
 ## Create a dictionnary
 
+```python
+>>> a = {}
+>>> a
+{}
+>>> type(a)
+<class 'dict'>
+>>> a = { 1: 'Red', 2: 'Blue', 3:'Yellow', 4: 'Green'}
+>>> a
+{1: 'Red', 2: 'Blue', 3: 'Yellow', 4: 'Green'}
+>>> a = { 'name': 'Doe', 1:'Red', 5:[ 3, 2, 1] }
+>>> a
+{'name': 'Doe', 1: 'Red', 5: [3, 2, 1]}
+>>>
+```
+
 ## Access to the elements of a dictionnary
 
-## Dictionnarylength
+```python
+>>> a = { 'firstname': 'John', 'lastname': 'Doe', 'age': 26 }
+>>> a['firstname']
+'John'
+>>> a.get('age')
+26
+>>>
+```
+The `get` method returns `none` if the element doesn't exist.
 
-## Dictionnary membership
+## Add or update an element in a dictionary
 
-## Operations on dictionnary
+```python
+>>> a = { 'firstname': 'John', 'lastname': 'Doe', 'age': 26 }
+>>> a
+{'firstname': 'John', 'lastname': 'Doe', 'age': 26}
+>>> a['age'] = 27
+>>> a['height'] = 1.85
+>>> a
+{'firstname': 'John', 'lastname': 'Doe', 'age': 27, 'height': 1.85}
+>>>
+```
 
-## Functions
+## Delete / remove elements from a dictionary
+
+```python
+>>> a = {'firstname': 'John', 'lastname': 'Doe', 'age': 27, 'height': 1.85}
+>>> age = a.pop('age')
+>>> a
+{'firstname': 'John', 'lastname': 'Doe', 'height': 1.85}
+>>> age
+27
+>>> element = a.popitem()
+>>> a
+{'firstname': 'John', 'lastname': 'Doe'}
+>>> element
+('height', 1.85)
+>>> del a['firstname']
+>>> a
+{'lastname': 'Doe'}
+>>> a.clear()
+>>> a
+{}
+>>> del a
+>>> a
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'a' is not defined
+```
+
+## Operations and Functions
+
+Operations or Functions | Description
+----|----
+`clear()` | Remove all items form the dictionary. 
+`copy()` | Return a shallow copy of the dictionary. 
+`fromkeys(seq[, v])` | Return a new dictionary with keys from `seq` and value equal to `v` (defaults to None). 
+`get(key[,d])` | Return the value of key. If `key` does not exit, return `d` (defaults to None). 
+`items()` | Return a new view of the dictionary's items (key, value). 
+`keys()` | Return a new view of the dictionary's keys. 
+`pop(key[,d]) | Remove the item with `key` and return its value or `d` if key is not found. If `d` is not provided and key is not found, raises KeyError. 
+`popitem()` | Remove and return an arbitary item (key, value). Raises KeyError if the dictionary is empty. 
+`setdefault(key[,d])` | If `key` is in the dictionary, return its value. If not, insert `key` with a value of `d` and return `d` (defaults to None). 
+`update([other])` | Update the dictionary with the key/value pairs from other, overwriting existing keys. 
+`values()` | Return a new view of the dictionary's values 
+
