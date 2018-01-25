@@ -285,6 +285,40 @@ Traceback (most recent call last):
 KeyError: 'e'
 ```
 
+Other method: `pop()`
+
+```python
+>>> a = {'a', 1, 3, 'z'}
+>>> a
+{ 1, 'a', 3, 'z'}
+>>> value = a.pop()
+>>> a
+{'a', 3, 'z'}
+>>> value
+1
+>>>
+```
+
+For deleting everything:
+```python
+>>> a.clear()
+>>> a
+set()
+>>>
+```
+
+## Operations on sets
+
+```python
+>>> a = { 1, 2, 3, 4 }
+>>> b = { 3, 4, 5, 6 }
+```
+
+Operation | Meaning | Results
+----  |---- | ----
+a \| b | Union | 
+a.union(b) | Union |
+
 # Dictionnaries
 
 
