@@ -314,12 +314,12 @@ set()
 >>> b = { 3, 4, 5, 6 }
 ```
 
-![Two sets](../blob/master/images/sets_two.png)
+![Two sets](../../blob/master/images/sets_two.png)
 
 Operation | Meaning | Results
 ----  |---- | ----
-a \| b | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
-a.union(b) | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
+a \| b | Union | ![Union of 2 sets](../../blob/master/images/sets_union.png)
+a.union(b) | Union | ![Union of 2 sets](../../blob/master/images/sets_union.png)
 
 # Dictionnaries
 
