@@ -202,7 +202,7 @@ The operations may help to modify a tuple. In the following example, we are repl
 >>> my_tuple = ('z',) + my_tuple[1:]
 >>> my_tuple
 ('z', 'string', 0.5, 3, 'a', 'b', 'c')
-
+```
 
 # Sets
 
