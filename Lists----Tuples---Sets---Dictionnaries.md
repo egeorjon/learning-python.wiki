@@ -1,9 +1,9 @@
 # Summary
-
 Object | Ordered | Mutable 
 ----|----|----
 Lists | Yes | Yes 
 Tuples |Yes | No
+
 Sets | | 
 Dictionnaries | | 
 
@@ -314,12 +314,12 @@ set()
 >>> b = { 3, 4, 5, 6 }
 ```
 
-![Two sets](../blob/master/images/sets_two.png)
+![Two sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_two.png)
 
 Operation | Meaning | Results
 ----  |---- | ----
-a \| b | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
-a.union(b) | Union | ![Union of 2 sets](../blob/master/images/sets_union.png)
+a \| b | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
+a.union(b) | Union | ![Union of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_union.png)
 
 # Dictionnaries
 
