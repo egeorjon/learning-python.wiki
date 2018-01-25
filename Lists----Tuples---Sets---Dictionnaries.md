@@ -314,6 +314,8 @@ set()
 >>> b = { 3, 4, 5, 6 }
 ```
 
+![Two sets](./blob/master/images/sets_two.png)
+
 Operation | Meaning | Results
 ----  |---- | ----
 a \| b | Union | 
