@@ -3,12 +3,10 @@ Object | Ordered | Mutable
 ----|----|----
 Lists | Yes | Yes 
 Tuples |Yes | No
-
-Sets | | 
+Sets | No | Yes
 Dictionnaries | | 
 
 # Common operations and functions
-
 
 Operation | Result
 ----|----
@@ -323,15 +321,23 @@ Operation | Meaning | Results
 `a - b` or `a.difference(b)` | Difference | ![Difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_difference.png)
 `a ^ b` or `a.symetric_difference(b)` | Symetric difference | ![Symatric difference of 2 sets](https://github.com/egeorjon/learning-python/blob/master/images/sets_symetric_diff.png)
 
-## Other methods
+## Other methods and functions
 
-
-Method | Description
+Method and functions | Description
 --- | ---
 `copy()` | Return a shallow copy of a set 
 `isdisjoint()` | Return True if two sets have a null intersection 
 `issubset()` | Return True if another set contains this set 
 `issuperset()` | Return True if this set contains another set 
+all() | Return True if all elements of the set are true (or if the set is empty). 
+any() |Return True if any element of the set is true. If the set is empty, return False. 
+enumerate() | Return an enumerate object. It contains the index and value of all the items of set as a pair. 
+len() | Return the length (the number of items) in the set. 
+max() | Return the largest item in the set. 
+min() | Return the smallest item in the set. 
+sorted() | Return a new sorted list from elements in the set(does not sort the set itself). 
+sum() | Return the sum of all elements in the set. 
+
 
 # Dictionnaries
 
