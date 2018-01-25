@@ -234,7 +234,10 @@ set()
 A **set** contains only unique values.
 
 
-## Access to the elements of a set
+## Access to a set / Change a set
+
+Sets are mutable. But since they are unordered, indexing have no meaning.
+We cannot access or change an element of set using indexing or slicing. Set does not support it.
 
 ```python
 >>> a[1]
@@ -243,15 +246,44 @@ Traceback (most recent call last):
 TypeError: 'set' object does not support indexing
 >>>
 ```
-As the type `set` is **unordered**, access to one element with an index makes no senses.
 
+We can add data to a set with `add()`, and `update()`. The `update()` function can get `list`, `tuple`, `set` or `string`.
 
-## Operations on set
+```python
+>>> a={1,'a'}
+>>> a
+{1,'a'}
+>>> a.add(3)
+>>> a
+{1,'a', 3}
+>>> a.update([1, 'z'])
+>>> a
+{'a', 1, 3, 'z'}
+```
 
+We can also remove elements `remove()` `discard()`.
 
+* With `discard()` no error message is displayed, even if the element we want to remove, doesn't exist
+* With `remove()` raises an error message if the element doesn't exist
 
-## Functions
-
+```python
+>>> a = {'a', 1, 3, 'z'}
+>>> a
+{'a', 1, 3, 'z'}
+>>> a.discard(1)
+>>> a
+{'a', 3, 'z'}
+>>> a.discard('e')
+>>> a
+{'a', 3, 'z'}
+>>> a.remove('z')
+>>> a
+{'a', 3}
+>>> a.remove('e')
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+KeyError: 'e'
+```
 
 # Dictionnaries
 
