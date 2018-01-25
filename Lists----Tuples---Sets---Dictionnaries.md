@@ -117,9 +117,6 @@ Similarly, the * operator repeats a list a given number of times:
 [1, 2, 3,1, 2, 3,1, 2, 3]
 ```
 
-## Functions
-
-
 # Tuples
 
 Tuple is an ordered sequence of items, same as list.The only difference is that tuples are immutable. Tuples once created cannot be modified.
@@ -176,8 +173,18 @@ TypeError: 'tuple' object does not support item assignment
 
 ## Tuple assignment
 
+Usually, we swap the values of two variables, with the following method:
+```python
+temp = a
+a = b
+b = temp
+```
+We need to use a temporary variable to proceed.
 
-## Tuple length
+Python provides a quicker method:
+```python
+a, b = b, a
+```
 
 ## Tuple membership
 
@@ -197,21 +204,51 @@ The operations may help to modify a tuple. In the following example, we are repl
 ('z', 'string', 0.5, 3, 'a', 'b', 'c')
 
 
-## Functions
-
-
-
 # Sets
+
+Set is an **unordered** collection of **unique** items. Common uses include membership testing, removing duplicates from a sequence, and computing mathematical operations such as intersection, union, difference, and symmetric difference. 
 
 ## Create a set
 
+```python
+>>> a={1,'a',3,'z'}
+>>> a
+{'a', 1, 3, 'z'}
+>>>
+```
+As we can see the values displayed are not in the same order than the values defined.
+
+```python
+>>> a=set()
+>>> a
+set()
+>>>
+```
+
+```python
+>>> a={1,'a',3, 1, 'z', 'a'}
+>>> a
+{'a', 1, 3, 'z'}
+>>>
+```
+A **set** contains only unique values.
+
+
 ## Access to the elements of a set
 
-## Set length
+```python
+>>> a[1]
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: 'set' object does not support indexing
+>>>
+```
+As the type `set` is **unordered**, access to one element with an index makes no senses.
 
-## Set membership
 
 ## Operations on set
+
+
 
 ## Functions
 
