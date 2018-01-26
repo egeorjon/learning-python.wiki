@@ -199,3 +199,26 @@ x << n | x shifted left by n bits (1)(2)
 x >> n | x shifted right by n bits (1)(3) 
 ~x | the bits of x inverted 
 
+# Cast numbers
+
+```python
+>>> a = 2.0
+>>> type(a)
+<class 'float'>
+>>> a = int(2.0)
+<class 'int'>
+>>> a = int(2.5)
+<class 'int'>
+>>> a
+2
+```
+
+```python
+>>> a = 2
+>>> type(a)
+<class 'int'>
+>>> a = int(2)
+<class float'>
+>>> a
+2.0
+```
