@@ -9,6 +9,7 @@ def <function name>(<arguments>):
     ... ...
     <statement>
 ```
+For *documentation strings*, please go to [Comments DocStrings](./Comments-DocStrings)
 
 # Variables spaces
 
