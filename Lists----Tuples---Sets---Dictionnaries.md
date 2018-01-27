@@ -4,7 +4,7 @@ Object | Ordered | Mutable
 Lists | Yes | Yes 
 Tuples |Yes | No
 Sets | No | Yes
-Dictionnaries | | 
+Dictionnaries | Yes | Yes
 
 # Common operations and functions
 
