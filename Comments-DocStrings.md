@@ -79,7 +79,7 @@ FUNCTIONS
 
 ```
 
-# Docstrings for Functions and Methods
+## Docstrings for Functions and Methods
 
 ```python
 def my_function(arg1, arg2, arg3):
@@ -101,7 +101,7 @@ def my_function(arg1, arg2, arg3):
     """
 ```
 
-# Docstrings for classes
+## Docstrings for classes
 
 ```python
 class myclass():
@@ -117,7 +117,7 @@ class myclass():
     """
 ```
 
-# DocStrings for a module
+## DocStrings for a module
 
 Every file should contain license boilerplate. Choose the appropriate boilerplate for the license used by the project (for example, Apache 2.0, BSD, LGPL, GPL)
 
