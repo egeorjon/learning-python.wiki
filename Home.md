@@ -9,7 +9,7 @@ Welcome to the learning-python wiki!
     1. [Numbers](./numbers)
     1. [Strings](./strings)
     1. [Data Structures](./data-structures)
-    1. [List comprehension](./list-comprehension)
+    1. [Lists comprehension](./lists-comprehension)
 1. [Flow control Tools](./Flow-control)
     1. [Assignment](./assignment)
     1. [Conditions operators](./Flow-control#conditions-operators)
