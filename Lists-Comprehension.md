@@ -44,7 +44,44 @@ We can get the same result, in one line, with a List Comprehension:
       [0,0,0]
       [0,0,0] ]
 >>>
+>>> # Flatten a matrix
+>>> matrix = [ [1, 2, 3], [4, 5, 6], [7, 8, 9] ]
+>>> return [x for row in matrix for x in row ]
+[ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]
+>>>
+>>> # Transpose a matrix
+>>> matrix
+>>> matrix = [ [1, 2, 3], 
+               [4, 5, 6], 
+               [7, 8, 9] ]
+>>> [[row[i] for row in matrix] for i in range(3)]
+>>> [[1, 4, 7], 
+     [2, 5, 8], 
+     [3, 6, 9] ]
+>>>
+>>> # Nested if
+>>> [y for y in range(100) if y % 2 == 0 if y % 5 == 0]
+[0, 10, 20, 30, 40, 50, 60, 70, 80, 90]
+>>>
+>>> # Filtering before the loop
+>>> ["Even" if i%2==0 else "Odd" for i in range(10)]
+['Even', 'Odd', 'Even', 'Odd', 'Even', 'Odd', 'Even', 'Odd', 'Even', 'Odd']
+>>> # Corresponding to [0, 1, 2, 3, 4, 5, 6, 7, 9 ]
 ```
 
+# With Dictionaries
+
+Example: Take two list of values `list1`, and `list2`, and build a dictionnarie with the first list as keys, and the second list as values
+With loop:
+```python
+d = {}
+for i in range(len(list1)):
+    d[list1[i]] = list2[i]
+print(d)
+```
+with a list comprehension:
+```python
+{ keys[i] : values[i] for i in range(len(keys)) }
+```
 
 
