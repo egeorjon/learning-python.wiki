@@ -11,7 +11,7 @@
 ## Exercice 2:
 
 * Get the radius, and the height of a right cone, 
-* Calculate and display the volume of this cone (the formula is V = × π × r² × h).
+* Calculate and display the volume of this cone (the formula is V = π × r² × h / 3).
 
 ## Exercice 2:
 
