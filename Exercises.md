@@ -13,12 +13,12 @@
 * Get the radius, and the height of a right cone, 
 * Calculate and display the volume of this cone (the formula is V = π × r² × h / 3).
 
-## Exercice 2:
+## Exercice 3:
 
 * Enter a float. 
-* If it is positive or null, display its root, otherwise display an error message.
+* If it is positive or null, display its square root, otherwise display an error message.
 
-## Exercice 3:
+## Exercice 4:
 
 * Define the list `my_list` with the values 17, 38, 10, 25, 72.
 * Do the following actions
@@ -32,14 +32,12 @@
     * Display the sub-list from the 3rd to the end of the list,
     * Display the sub-list of the complete list.
 
-## Exercice 4:
+## Exercice 5:
 
 * The lexicographic order is that of the dictionary.
 * Enter two words, compare them to find the "smallest" and display the result.
 * Repeat the exercise using the ternary instruction: `<res> = <a> if <condition> else <b>`
 
-## Exercice 5:
+## Exercice 6:
 
 Write a function that takes a list of words as argument, and return a dictionary that contains the frequency of all words of the list
-
-
