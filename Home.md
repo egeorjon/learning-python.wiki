@@ -18,7 +18,7 @@ Welcome to the learning-python wiki!
     1. [while statement](./Flow-control#while-statement)
     1. [Break / continue / else / pass](./Flow-control#break--continue--else--pass)
 1. [Functions](./functions)
-1. [Comments / Docstrings](./docstrings)
+1. [Comments / Docstrings](./Comments-DocStrings)
 1. [Objects and classes](./objects-and-classes)
 1. [Modules and Packages](./Modules-and-packages)
 1. [References](./references)
