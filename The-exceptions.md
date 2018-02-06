@@ -9,9 +9,6 @@ When we write a program, we have two kinds of errors
     * But something goes wrong.
 
 These runtime errors are called **Exceptions**.
-When these exceptions occur, it causes the current process to stop and passes it to the calling process until it is handled. If not handled, our program will crash.
-
-Sometimes, when something goes wrong in a program, we have an error:
 ```python
 >>> int('a')
 Traceback (most recent call last):
@@ -31,9 +28,50 @@ In the two examples above,
 * `ValueError`, and `ZeroDivisionError` are exception types,
 * `invalid literal for int() with base 10: 'a'` and `float division by zero` are the error messages
 
+When these exceptions occur, it causes the current process to stop and passes it to the calling process until it is handled. If not handled, our program will crash.
+
 # Handling Exception with Python
 
+Syntax:
+```python
+try:
+   # Do something
+   ... ...
 
+except <Exception type 1>:
+   # Handle <Exception type 1> exception
+   ... ...
+
+except (Exception type 2, Exception type 3):
+   # Handle multiple exceptions
+   # ... ...
+
+except:
+   # handle all other exceptions
+   ... ...
+else:
+   # Option statement
+   # statements to be executed when the try section: sentence is done without error
+   ... ...
+finally:
+   # Option statement
+   # Executed no matter what happen in the try section
+   ... ...
+```
+
+Example:
+```python
+try:
+    result = Numerator / Denominator
+except NameError:
+    print("Variable Numerator or DenominatorLa is not defined.")
+except TypeError:
+    print("One of the variable Numerator / Denominator is not a numeric value, and cannot be used in a division")
+except ZeroDivisionError:
+    print("Denominator is equal to 0")
+else:
+    print("The division result is", result)
+```
 
 # Built-in Exception hierarchy
 
