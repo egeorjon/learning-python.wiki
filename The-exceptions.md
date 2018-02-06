@@ -81,6 +81,7 @@ However, sometimes you may need to create custom exceptions that serves your pur
 
 # Built-in Exception hierarchy
 
+```
 BaseException
  +-- SystemExit (Raised by sys.exit() function)
  +-- KeyboardInterrupt (Raised when the user hits interrupt key (Ctrl+c or delete))
@@ -145,3 +146,4 @@ BaseException
            +-- UnicodeWarning
            +-- BytesWarning
            +-- ResourceWarning
+```
