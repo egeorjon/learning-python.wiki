@@ -1,71 +1,105 @@
+# Introduction
+
+When we write a program, we have two kinds of errors
+* Syntax errors (or parising errors): errors occurring when we write something wrong (bad syntax, missing semi-colon, ...)
+    * This error is raised by Python, as soon as we are trying to run the program. 
+    * If we have such error, nothing is executed.
+* "runtime" errors: errors occurring during the program execution. 
+    * The program syntax is correct,
+    * But something goes wrong.
+
+These runtime errors are called **Exceptions**.
+When these exceptions occur, it causes the current process to stop and passes it to the calling process until it is handled. If not handled, our program will crash.
+
+Sometimes, when something goes wrong in a program, we have an error:
+```python
+>>> int('a')
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ValueError: invalid literal for int() with base 10: 'a'
+>>>
+```
+or 
+```python
+>>> 3.14/0
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ZeroDivisionError: float division by zero
+>>>
+```
+In the two examples above, 
+* `ValueError`, and `ZeroDivisionError` are exception types,
+* `invalid literal for int() with base 10: 'a'` and `float division by zero` are the error messages
+
+# Handling Exception with Python
+
 
 
 # Built-in Exception hierarchy
 
-Exception type | Purpose
----- | ----
-BaseException |
-	Exception |
-		ArithmeticError |
-			FloatingPointError |
-			OverflowError |
-			ZeroDivisionError |
-		AssertionError |
-		AttributeError |
-		BufferError |
-		EOFError |
-		ImportError |
-			ModuleNotFoundError |
-		LookupError |
-			IndexError |
-			KeyError |
-		MemoryError |
-		NameError |
-			UnboundLocalError |
-		OSError |
-			BlockingIOError |
-			ChildProcessError |
-			ConnectionError |
-				BrokenPipeError |
-				ConnectionAbortedError |
-				ConnectionRefusedError |
-				ConnectionResetError |
-			FileExistsError |
-			FileNotFoundError |
-			InterruptedError |
-			IsADirectoryError |
-			NotADirectoryError |
-			PermissionError |
-			ProcessLookupError |
-			TimeoutError |
-		ReferenceError |
-		RuntimeError |
-			NotImplementedError |
-			RecursionError |
-		StopIteration |
-		StopAsyncIteration |
-		SyntaxError |
-			IndentationError |
-				TabError |
-		SystemError |
-		TypeError |
-		ValueError |
-			UnicodeError |
-				UnicodeDecodeError |
-				UnicodeEncodeError |
-				UnicodeTranslateError |
-		Warning |
-			BytesWarning |
-			DeprecationWarning |
-			FutureWarning |
-			ImportWarning |
-			PendingDeprecationWarning |
-			ResourceWarning |
-			RuntimeWarning |
-			SyntaxWarning |
-			UnicodeWarning |
-			UserWarning |
-		GeneratorExit |
-		KeyboardInterrupt |
-		SystemExit |
- |
+Exception type|Purpose
+----|----
+BaseException|
+. . Exception|
+. . . . ArithmeticError|
+. . . . . . FloatingPointError|Raised when a floating point operation fails.
+. . . . . . OverflowError|Raised when result of an arithmetic operation is too large to be represented.
+. . . . . . ZeroDivisionError|Raised when second operand of division or modulo operation is zero.
+. . . . AssertionError|Raised when assert statement fails.
+. . . . AttributeError|Raised when attribute assignment or reference fails.
+. . . . BufferError|
+. . . . EOFError|Raised when the input() functions hits end-of-file condition.
+. . . . ImportError|Raised when the imported module is not found.
+. . . . . . ModuleNotFoundError|
+. . . . LookupError|
+. . . . . . IndexError|Raised when index of a sequence is out of range.
+. . . . . . KeyError|Raised when a key is not found in a dictionary.
+. . . . MemoryError|Raised when an operation runs out of memory.
+. . . . NameError|Raised when a variable is not found in local or global scope.
+. . . . . . UnboundLocalError|Raised when a reference is made to a local variable in a function or method, but no value has been bound to that variable.
+. . . . OSError|Raised when system operation causes system related error.
+. . . . . . BlockingIOError|
+. . . . . . ChildProcessError|
+. . . . . . ConnectionError|
+. . . . . . . . BrokenPipeError|
+. . . . . . . . ConnectionAbortedError|
+. . . . . . . . ConnectionRefusedError|
+. . . . . . . . ConnectionResetError|
+. . . . . . FileExistsError|
+. . . . . . FileNotFoundError|
+. . . . . . InterruptedError|
+. . . . . . IsADirectoryError|
+. . . . . . NotADirectoryError|
+. . . . . . PermissionError|
+. . . . . . ProcessLookupError|
+. . . . . . TimeoutError|
+. . . . ReferenceError|Raised when a weak reference proxy is used to access a garbage collected referent.
+. . . . RuntimeError|Raised when an error does not fall under any other category.
+. . . . . . NotImplementedError|Raised by abstract methods.
+. . . . . . RecursionError|
+. . . . StopIteration|Raised by next() function to indicate that there is no further item to be returned by iterator.
+. . . . StopAsyncIteration|
+. . . . SyntaxError|Raised by parser when syntax error is encountered.
+. . . . . . IndentationError|Raised when there is incorrect indentation.
+. . . . . . . . TabError|Raised when indentation consists of inconsistent tabs and spaces.
+. . . . SystemError|Raised when interpreter detects internal error.
+. . . . TypeError|Raised when a function or operation is applied to an object of incorrect type.
+. . . . ValueError|Raised when a function gets argument of correct type but improper value.
+. . . . . . UnicodeError|Raised when a Unicode-related encoding or decoding error occurs.
+. . . . . . . . UnicodeDecodeError|Raised when a Unicode-related error occurs during decoding.
+. . . . . . . . UnicodeEncodeError|Raised when a Unicode-related error occurs during encoding.
+. . . . . . . . UnicodeTranslateError|Raised when a Unicode-related error occurs during translating.
+. . . . Warning|
+. . . . . . BytesWarning|
+. . . . . . DeprecationWarning|
+. . . . . . FutureWarning|
+. . . . . . ImportWarning|
+. . . . . . PendingDeprecationWarning|
+. . . . . . ResourceWarning|
+. . . . . . RuntimeWarning|
+. . . . . . SyntaxWarning|
+. . . . . . UnicodeWarning|
+. . . . . . UserWarning|
+. . . . GeneratorExit|
+. . . . KeyboardInterrupt|Raised when the user hits interrupt key (Ctrl+c or delete).
+. . . . SystemExit|Raised by sys.exit() function.
