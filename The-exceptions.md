@@ -75,9 +75,75 @@ else:
 
 # User defined exceptions
 
-Python has many built-in exceptions which forces your program to output an error when something in it goes wrong.
+Python has many [built-in exceptions](#built-in-exception-hierarchy) which forces your program to output an error when something in it goes wrong.
 However, sometimes you may need to create custom exceptions that serves your purpose
+We have two ways for managing our own exceptions
+* Use the existing exception classes,
+* Add and manage our own exception classes
 
+## Use the existing exception classes
+The syntax is the following:
+```python
+try:
+    # statements
+    ... ...
+    raise <built-in exception type>(<message>)
+except <the built-in exception type> as <exception>)
+    # statements
+    ... ...
+```
+Example
+```python
+try:
+   a = int(input("Enter a positive integer: "))
+   if a <= 0:
+      raise ValueError("That is not a positive number!")
+except ValueError as ve:
+   print(ve)
+```
+provides the following result:
+```
+Enter a positive integer: -2
+That is not a positive number!
+```
+
+## Create our own exception type
+
+Example coming from [Programiz](https://www.programiz.com/python-programming/user-defined-exception)
+
+```python
+# define Python user-defined exceptions
+class ValueTooSmallError(Exception):
+   """Raised when the input value is too small"""
+   pass
+
+class ValueTooLargeError(Exception):
+   """Raised when the input value is too large"""
+   pass
+
+# our main program
+# user guesses a number until he/she gets it right
+
+# you need to guess this number
+number = 10
+
+while True:
+   try:
+       i_num = int(input("Enter a number: "))
+       if i_num < number:
+           raise ValueTooSmallError
+       elif i_num > number:
+           raise ValueTooLargeError
+       break
+   except ValueTooSmallError:
+       print("This value is too small, try again!")
+       print()
+   except ValueTooLargeError:
+       print("This value is too large, try again!")
+       print()
+
+print("Congratulations! You guessed it correctly.")
+```
 
 # Built-in Exception hierarchy
 
