@@ -38,11 +38,11 @@ try:
    # Do something
    ... ...
 
-except <Exception type 1>:
+except <Exception type 1> as <Exception message>:
    # Handle <Exception type 1> exception
    ... ...
 
-except (Exception type 2, Exception type 3):
+except Exception type 2 as <Exception message>, Exception type 3 as <Exception message>:
    # Handle multiple exceptions
    # ... ...
 
@@ -73,71 +73,75 @@ else:
     print("The division result is", result)
 ```
 
+# User defined exceptions
+
+Python has many built-in exceptions which forces your program to output an error when something in it goes wrong.
+However, sometimes you may need to create custom exceptions that serves your purpose
+
+
 # Built-in Exception hierarchy
 
-Exception type|Purpose
-----|----
-BaseException|
-. . Exception|
-. . . . ArithmeticError|
-. . . . . . FloatingPointError|Raised when a floating point operation fails.
-. . . . . . OverflowError|Raised when result of an arithmetic operation is too large to be represented.
-. . . . . . ZeroDivisionError|Raised when second operand of division or modulo operation is zero.
-. . . . AssertionError|Raised when assert statement fails.
-. . . . AttributeError|Raised when attribute assignment or reference fails.
-. . . . BufferError|
-. . . . EOFError|Raised when the input() functions hits end-of-file condition.
-. . . . ImportError|Raised when the imported module is not found.
-. . . . . . ModuleNotFoundError|
-. . . . LookupError|
-. . . . . . IndexError|Raised when index of a sequence is out of range.
-. . . . . . KeyError|Raised when a key is not found in a dictionary.
-. . . . MemoryError|Raised when an operation runs out of memory.
-. . . . NameError|Raised when a variable is not found in local or global scope.
-. . . . . . UnboundLocalError|Raised when a reference is made to a local variable in a function or method, but no value has been bound to that variable.
-. . . . OSError|Raised when system operation causes system related error.
-. . . . . . BlockingIOError|
-. . . . . . ChildProcessError|
-. . . . . . ConnectionError|
-. . . . . . . . BrokenPipeError|
-. . . . . . . . ConnectionAbortedError|
-. . . . . . . . ConnectionRefusedError|
-. . . . . . . . ConnectionResetError|
-. . . . . . FileExistsError|
-. . . . . . FileNotFoundError|
-. . . . . . InterruptedError|
-. . . . . . IsADirectoryError|
-. . . . . . NotADirectoryError|
-. . . . . . PermissionError|
-. . . . . . ProcessLookupError|
-. . . . . . TimeoutError|
-. . . . ReferenceError|Raised when a weak reference proxy is used to access a garbage collected referent.
-. . . . RuntimeError|Raised when an error does not fall under any other category.
-. . . . . . NotImplementedError|Raised by abstract methods.
-. . . . . . RecursionError|
-. . . . StopIteration|Raised by next() function to indicate that there is no further item to be returned by iterator.
-. . . . StopAsyncIteration|
-. . . . SyntaxError|Raised by parser when syntax error is encountered.
-. . . . . . IndentationError|Raised when there is incorrect indentation.
-. . . . . . . . TabError|Raised when indentation consists of inconsistent tabs and spaces.
-. . . . SystemError|Raised when interpreter detects internal error.
-. . . . TypeError|Raised when a function or operation is applied to an object of incorrect type.
-. . . . ValueError|Raised when a function gets argument of correct type but improper value.
-. . . . . . UnicodeError|Raised when a Unicode-related encoding or decoding error occurs.
-. . . . . . . . UnicodeDecodeError|Raised when a Unicode-related error occurs during decoding.
-. . . . . . . . UnicodeEncodeError|Raised when a Unicode-related error occurs during encoding.
-. . . . . . . . UnicodeTranslateError|Raised when a Unicode-related error occurs during translating.
-. . . . Warning|
-. . . . . . BytesWarning|
-. . . . . . DeprecationWarning|
-. . . . . . FutureWarning|
-. . . . . . ImportWarning|
-. . . . . . PendingDeprecationWarning|
-. . . . . . ResourceWarning|
-. . . . . . RuntimeWarning|
-. . . . . . SyntaxWarning|
-. . . . . . UnicodeWarning|
-. . . . . . UserWarning|
-. . . . GeneratorExit|
-. . . . KeyboardInterrupt|Raised when the user hits interrupt key (Ctrl+c or delete).
-. . . . SystemExit|Raised by sys.exit() function.
+BaseException
+ +-- SystemExit (Raised by sys.exit() function)
+ +-- KeyboardInterrupt (Raised when the user hits interrupt key (Ctrl+c or delete))
+ +-- GeneratorExit
+ +-- Exception
+      +-- StopIteration
+      +-- StopAsyncIteration (Raised by next() function to indicate that there is no further item to be returned by iterator)
+      +-- ArithmeticError
+      |    +-- FloatingPointError (Raised when a floating point operation fails.)
+      |    +-- OverflowError (Raised when result of an arithmetic operation is too large to be represented.)
+      |    +-- ZeroDivisionError (Raised when second operand of division or modulo operation is zero)
+      +-- AssertionError (Raised when assert statement fails)
+      +-- AttributeError (Raised when attribute assignment or reference fails)
+      +-- BufferError
+      +-- EOFError (Raised when the input() functions hits end-of-file condition)
+      +-- ImportError (Raised when the imported module is not found)
+      |    +-- ModuleNotFoundError
+      +-- LookupError
+      |    +-- IndexError (Raised when index of a sequence is out of range)
+      |    +-- KeyError (Raised when a key is not found in a dictionary)
+      +-- MemoryError (Raised when an operation runs out of memory)
+      +-- NameError (Raised when a variable is not found in local or global scope)
+      |    +-- UnboundLocalError (Raised when a reference is made to a local variable in a function or method, but no value has been bound to that variable)
+      +-- OSError (Raised when system operation causes system related error)
+      |    +-- BlockingIOError
+      |    +-- ChildProcessError
+      |    +-- ConnectionError
+      |    |    +-- BrokenPipeError
+      |    |    +-- ConnectionAbortedError
+      |    |    +-- ConnectionRefusedError
+      |    |    +-- ConnectionResetError
+      |    +-- FileExistsError
+      |    +-- FileNotFoundError
+      |    +-- InterruptedError
+      |    +-- IsADirectoryError
+      |    +-- NotADirectoryError
+      |    +-- PermissionError
+      |    +-- ProcessLookupError
+      |    +-- TimeoutError
+      +-- ReferenceError (Raised when a weak reference proxy is used to access a garbage collected referent)
+      +-- RuntimeError (Raised when an error does not fall under any other category)
+      |    +-- NotImplementedError (Raised by abstract methods)
+      |    +-- RecursionError
+      +-- SyntaxError (Raised by parser when syntax error is encountered)
+      |    +-- IndentationError (Raised when there is incorrect indentation)
+      |         +-- TabError (Raised when indentation consists of inconsistent tabs and spaces)
+      +-- SystemError (Raised when interpreter detects internal error)
+      +-- TypeError (Raised when a function or operation is applied to an object of incorrect type)
+      +-- ValueError (Raised when a function gets argument of correct type but improper value)
+      |    +-- UnicodeError  (Raised when a Unicode-related encoding or decoding error occurs)
+      |         +-- UnicodeDecodeError (Raised when a Unicode-related error occurs during decoding)
+      |         +-- UnicodeEncodeError (Raised when a Unicode-related error occurs during encoding)
+      |         +-- UnicodeTranslateError (Raised when a Unicode-related error occurs during translating)
+      +-- Warning
+           +-- DeprecationWarning
+           +-- PendingDeprecationWarning
+           +-- RuntimeWarning
+           +-- SyntaxWarning
+           +-- UserWarning
+           +-- FutureWarning
+           +-- ImportWarning
+           +-- UnicodeWarning
+           +-- BytesWarning
+           +-- ResourceWarning
