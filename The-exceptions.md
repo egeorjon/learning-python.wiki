@@ -236,3 +236,7 @@ BaseException
            +-- BytesWarning
            +-- ResourceWarning
 ```
+
+# References
+
+* [Gestion des erreurs en Python](http://sametmax.com/gestion-des-erreurs-en-python/)
