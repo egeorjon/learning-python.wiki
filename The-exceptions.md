@@ -240,3 +240,4 @@ BaseException
 # References
 
 * [Gestion des erreurs en Python](http://sametmax.com/gestion-des-erreurs-en-python/)
+* [The definitive guide to Python exceptions ](https://julien.danjou.info/blog/2016/python-exceptions-guide)
