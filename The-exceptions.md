@@ -73,6 +73,29 @@ else:
     print("The division result is", result)
 ```
 
+## Exception are objects
+
+The exceptions are objects: once we get them with the `as` statement, we can use them as usual objects.
+```python
+try:
+    f = open("nawak")
+except IOError as e:
+    print("args: ", e.args)
+    print("errno: ", e.errno)
+    print("filename: ", e.filename)
+    print("strerror: ", e.strerror)
+    raise e # we can raise the exception again in order to catch it later
+    # raise <another exception> we can raise another exception.
+``` 
+
+This example will give the following result:
+```
+## args: (2, 'No such file or directory')
+## errno: 2
+## filename: nawak
+## strerror: No such file or directory
+```
+
 # User defined exceptions
 
 Python has many [built-in exceptions](#built-in-exception-hierarchy) which forces your program to output an error when something in it goes wrong.
