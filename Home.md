@@ -22,5 +22,6 @@ Welcome to the learning-python wiki!
 1. [Comments / Docstrings](./Comments-DocStrings)
 1. [Objects and classes](./objects-and-classes)
 1. [Modules and Packages](./Modules-and-packages)
+1. [System development](./system-development)
 1. [References](./references)
 1. [Exercises](./exercises)
