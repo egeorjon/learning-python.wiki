@@ -23,5 +23,6 @@ Welcome to the learning-python wiki!
 1. [Objects and classes](./objects-and-classes)
 1. [Modules and Packages](./Modules-and-packages)
 1. [System development](./system-development)
+1. [Network](./network)
 1. [References](./references)
 1. [Exercises](./exercises)
