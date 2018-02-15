@@ -123,6 +123,85 @@ The output is
 12/12/2010 11:46:36 AM is when this event was logged.
 ```
 
+
+# Command lines parameters
+
+Python allows to run programs from the command line.
+We can specify options to these programs by adding **arguments**, of **flags**.
+
+Python provides differents ways to manage these arguments, and the short or long flags.
+
+## Use sys.argv
+
+`sys.argv` is a list containing all arguments, and flags of the command line.
+
+```python
+import sys
+
+for arg in sys.argv:
+    print arg
+```
+
+```shell
+$ python script.py abc def --help
+script.py
+abc
+def
+--help
+```
+
+Comments
+
+* the first element of `argv` is the script itself,
+* the other elements are the arguments, and flags.
+
+
+## getopts
+
+The previous method is useful to collect arguments, but we still need to analyze them.
+
+```python
+
+def usage():
+	# print usage
+
+
+try:
+	opts, args = getopt.getopt(argv[1:], "hg:d", ["help", "grammar="])
+except getopt.GetoptError:
+	usage()
+	sys.exit(2)
+```
+
+Comments:
+
+* getopt syntax: `getopt(<args>, <short flags>, <long flags>)`
+* Short flags:
+	* <letter>  for a flag (`h` for -h, `d` for -d)
+	* <letter:> for an argument (`g:` for g=)
+* Long flags: a list
+	* `help` means --help
+	* `grammar=` means --grammar=
+
+```python
+def main(argv):
+    grammar = "kant.xml"
+    try:
+        opts, args = getopt.getopt(argv, "hg:d", ["help", "grammar="])
+    except getopt.GetoptError:
+        usage()
+        sys.exit(2)
+    for opt, arg in opts:
+        if opt in ("-h", "--help"):
+            usage()
+            sys.exit()
+        elif opt == '-d':
+            global _debug
+            _debug = 1
+        elif opt in ("-g", "--grammar"):
+            grammar = arg
+```
+
 ## References
 
 * [Python documentation - 3.6 - How to Logging](https://docs.python.org/3.6/howto/logging.html)
