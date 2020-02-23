@@ -1,7 +1,3 @@
-Welcome to the learning-python wiki!
-
-# Table of content
-
 1. [Introduction](./introduction)
     1. [Keywords](./introduction#keywords)
 1. Types and operations
